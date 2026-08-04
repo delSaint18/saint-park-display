@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SAINT PARK DISPLAY: the specimen</title>
+<meta name="description" content="A heavy condensed display typeface drawn by a Python program. Two weights, OFL licensed, the display face across every Saint Park tool.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://delsaint18.github.io/saint-park-display/">
+<meta property="og:title" content="SAINT PARK DISPLAY: the specimen">
+<meta property="og:description" content="I wrote a Python program that draws my typeface, and it's the display face across everything I make.">
+<style>
+@font-face{font-family:'Saint Park Display';src:url('SaintParkDisplay-Heavy.ttf') format('truetype');font-weight:900}
+@font-face{font-family:'Saint Park Display';src:url('SaintParkDisplay-Regular.ttf') format('truetype');font-weight:400}
+
+:root{
+  --sky:#a9d9f2; --ink:#0d0d0d; --paper:#ffffff; --shadow:#0d0d0d;
+  --display:'Saint Park Display','Arial Black',sans-serif;
+  --ui:'Space Grotesk',system-ui,-apple-system,sans-serif;
+  --serif:Georgia,serif;
+}
+[data-theme="night"]{
+  --sky:#0d1016; --ink:#f2f5f9; --paper:#151a22; --shadow:#3d6d94;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--sky)}
+body{
+  font-family:var(--ui); color:var(--ink); background:var(--sky);
+  padding:34px 22px 60px; min-height:100vh; transition:background .25s ease,color .25s ease;
+}
+.wrap{max-width:900px; margin:0 auto}
+header{display:flex; justify-content:space-between; align-items:flex-start; gap:14px; margin-bottom:8px}
+.kicker{font-weight:700; font-size:12px; letter-spacing:.14em}
+#theme{
+  font-family:var(--ui); font-weight:700; font-size:13px; cursor:pointer;
+  background:var(--paper); color:var(--ink); border:3px solid var(--ink); border-radius:4px;
+  padding:8px 14px; box-shadow:5px 5px 0 var(--shadow);
+}
+#theme:hover{transform:translate(-2px,-2px); box-shadow:7px 7px 0 var(--shadow)}
+h1{
+  font-family:var(--display); font-weight:900; font-size:clamp(52px,11vw,130px);
+  line-height:.92; text-transform:uppercase; margin:10px 0 14px;
+}
+.claim{font-family:var(--serif); font-style:italic; font-size:clamp(16px,2.4vw,21px); max-width:640px; line-height:1.5}
+
+.card{
+  background:var(--paper); border:3px solid var(--ink); border-radius:6px;
+  box-shadow:7px 7px 0 var(--shadow); padding:24px 26px; margin:26px 0;
+  overflow:hidden;
+}
+.card h2{font-weight:700; font-size:12.5px; letter-spacing:.12em; text-transform:uppercase; margin-bottom:16px; border-bottom:3px solid var(--ink); padding-bottom:8px}
+.sp{font-family:var(--display); font-weight:900; line-height:1.05; overflow-wrap:anywhere}
+.sp.reg{font-weight:400}
+.row{margin:10px 0}
+.row small{display:block; font-family:var(--ui); font-size:11px; letter-spacing:.06em; opacity:.7; margin-bottom:2px}
+.ramp .sp{white-space:nowrap; overflow:hidden}
+.words .sp{font-size:clamp(30px,6vw,54px)}
+.btns{display:flex; gap:14px; flex-wrap:wrap; margin-top:18px}
+.btn{
+  display:inline-block; font-family:var(--ui); font-weight:700; font-size:14px; text-decoration:none;
+  background:var(--ink); color:var(--sky); border:3px solid var(--ink); border-radius:4px;
+  padding:11px 18px; box-shadow:5px 5px 0 var(--shadow);
+}
+.btn.ghost{background:var(--paper); color:var(--ink)}
+.btn:hover{transform:translate(-2px,-2px); box-shadow:7px 7px 0 var(--shadow)}
+.proofs{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px}
+.proofs figure{border:3px solid var(--ink); border-radius:4px; overflow:hidden; background:#fff}
+.proofs img{display:block; width:100%; height:auto}
+.proofs figcaption{font-size:11.5px; padding:7px 10px; border-top:3px solid var(--ink); background:var(--paper)}
+p.body{font-size:15px; line-height:1.6; max-width:640px; margin-bottom:10px}
+code{font-family:ui-monospace,monospace; font-size:13px; background:rgba(125,125,125,.15); padding:2px 6px; border-radius:3px}
+footer{margin-top:40px; text-align:center; font-family:var(--serif); font-style:italic; font-size:13px; opacity:.75}
+</style>
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("sp-theme")||"day")}catch(e){}</script>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">SAINT PARK · TYPE</div>
+  <button id="theme">☾ Night</button>
+</header>
+
+<h1>Saint Park<br>Display</h1>
+<p class="claim">I wrote a Python program that draws my typeface, and it's the display face across everything I make.</p>
+
+<div class="btns">
+  <a class="btn" href="SaintParkDisplay-Heavy.ttf" download>Download Heavy ↓</a>
+  <a class="btn" href="SaintParkDisplay-Regular.ttf" download>Download Regular ↓</a>
+  <a class="btn ghost" href="https://github.com/delSaint18/saint-park-display">The program on GitHub →</a>
+</div>
+
+<div class="card">
+  <h2>The alphabet · Heavy</h2>
+  <div class="row"><div class="sp" style="font-size:clamp(28px,5.6vw,52px)">ABCDEFGHIJKLM<br>NOPQRSTUVWXYZ</div></div>
+  <div class="row"><div class="sp" style="font-size:clamp(28px,5.6vw,52px)">0123456789 ?=+;')(&quot;</div></div>
+</div>
+
+<div class="card">
+  <h2>The alphabet · Regular</h2>
+  <div class="row"><div class="sp reg" style="font-size:clamp(28px,5.6vw,52px)">ABCDEFGHIJKLM<br>NOPQRSTUVWXYZ</div></div>
+  <div class="row"><div class="sp reg" style="font-size:clamp(28px,5.6vw,52px)">abcdefghijklm<br>nopqrstuvwxyz</div></div>
+  <div class="row"><div class="sp reg" style="font-size:clamp(28px,5.6vw,52px)">0123456789 ?=+;')(&quot;</div></div>
+</div>
+
+<div class="card ramp">
+  <h2>The ramp</h2>
+  <div class="row"><small>18px</small><div class="sp" style="font-size:18px">WHERE THE ARTISTS GO TO PLAY</div></div>
+  <div class="row"><small>28px</small><div class="sp" style="font-size:28px">WHERE THE ARTISTS GO TO PLAY</div></div>
+  <div class="row"><small>44px</small><div class="sp" style="font-size:44px">WHERE THE ARTISTS GO</div></div>
+  <div class="row"><small>72px</small><div class="sp" style="font-size:72px">WHERE THE</div></div>
+  <div class="row"><small>110px</small><div class="sp" style="font-size:110px">WHERE</div></div>
+</div>
+
+<div class="card words">
+  <h2>In the wild</h2>
+  <div class="row"><div class="sp">RAMPART STUDIO</div></div>
+  <div class="row"><div class="sp">THE PATH</div></div>
+  <div class="row"><div class="sp">SAINT PARK RACK</div></div>
+  <div class="row"><div class="sp reg">BLOCKS ARE YOUR CLAY</div></div>
+</div>
+
+<div class="card">
+  <h2>How it is made</h2>
+  <p class="body">There is no font editor in this workflow. Each glyph is authored in Python as a stack of positive and negative shapes; Skia pathops unions and subtracts them into final outlines, and fontTools compiles the result into the TTFs you can download above. Change the program, run it again, and the whole typeface updates.</p>
+  <p class="body">Build it yourself: <code>pip install fonttools skia-pathops</code>, then <code>python3 saintpark_font_generator.py</code>.</p>
+  <p class="body">Licensed under the SIL Open Font License 1.1. Use it, embed it, ship it; keep the license with it.</p>
+</div>
+
+<div class="card">
+  <h2>The proofs · v3 to v5</h2>
+  <div class="proofs">
+    <figure><img src="proof-sheet-3.png" alt="Proof sheet, version 3 of the typeface"><figcaption>v3: first full set</figcaption></figure>
+    <figure><img src="proof-sheet-4.png" alt="Proof sheet, version 4 of the typeface"><figcaption>v4: tighter counters</figcaption></figure>
+    <figure><img src="proof-sheet-5.png" alt="Proof sheet, version 5 of the typeface"><figcaption>v5: the shipped face</figcaption></figure>
+  </div>
+</div>
+
+<footer>SAINTPARK · a delSaint practice · every piece is a song</footer>
+</div>
+
+<script>
+var btn = document.getElementById('theme');
+function apply(t){
+  document.documentElement.setAttribute('data-theme', t);
+  btn.textContent = t === 'night' ? '☀ Day' : '☾ Night';
+  try{ localStorage.setItem('sp-theme', t); }catch(e){}
+}
+btn.addEventListener('click', function(){
+  apply(document.documentElement.getAttribute('data-theme') === 'night' ? 'day' : 'night');
+});
+apply(document.documentElement.getAttribute('data-theme') || 'day');
+</script>
+</body>
+</html>
